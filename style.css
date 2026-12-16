@@ -1,0 +1,222 @@
+/* ---------- General styles ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6fb;
+  color: #222222;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+}
+
+section {
+  padding: 50px 40px;
+}
+
+section h2 {
+  text-align: center;
+  color: #1d2b53;
+  font-size: 32px;
+  margin-top: 0;
+}
+
+/* ---------- Header and navigation ---------- */
+header {
+  background-color: #1d2b53;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  padding: 6px 10px;
+  border-bottom: 3px solid transparent;
+}
+
+nav a:hover {
+  border-bottom: 3px solid #ffd23f;
+  transition: 0.4s;
+}
+
+/* ---------- Home section ---------- */
+#home {
+  background-color: #dbe4ff;
+  text-align: center;
+  padding: 80px 40px;
+}
+
+#home h1 {
+  color: #1d2b53;
+  font-size: 42px;
+}
+
+#home p {
+  max-width: 700px;
+  margin: 15px auto;
+  font-size: 18px;
+}
+
+/* ---------- Boxes for programs and faculty ---------- */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.box {
+  background-color: white;
+  border: 2px solid #1d2b53;
+  border-radius: 10px;
+  padding: 15px;
+  width: 260px;
+  text-align: center;
+}
+
+.box img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.box h3 {
+  color: #1d2b53;
+  margin: 12px 0 5px 0;
+}
+
+.box p {
+  margin: 0;
+}
+
+#faculty {
+  background-color: white;
+}
+
+#faculty .box {
+  background-color: #f4f6fb;
+}
+
+/* ---------- Form ---------- */
+#inquiryForm {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: white;
+  border: 2px solid #1d2b53;
+  border-radius: 10px;
+  padding: 25px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #aab4d2;
+  border-radius: 5px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+button {
+  background-color: #4a6cf7;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  margin-top: 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d2b53;
+}
+
+#successMessage {
+  color: green;
+  font-weight: bold;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: #1d2b53;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ---------- Tablet screens (up to 900px) ---------- */
+@media (max-width: 900px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  nav a {
+    margin: 0 8px;
+  }
+
+  #home h1 {
+    font-size: 34px;
+  }
+
+  .box {
+    width: 45%;
+  }
+}
+
+/* ---------- Mobile screens (up to 600px) ---------- */
+@media (max-width: 600px) {
+  section {
+    padding: 30px 15px;
+  }
+
+  nav a {
+    display: block;
+    margin: 5px 0;
+    text-align: center;
+  }
+
+  #home h1 {
+    font-size: 26px;
+  }
+
+  #home p {
+    font-size: 16px;
+  }
+
+  .box {
+    width: 100%;
+  }
+}

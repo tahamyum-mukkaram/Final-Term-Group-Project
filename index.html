@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Technology Department</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation bar -->
+  <header>
+    <h2 class="logo">Creative Technology</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#programs">Academic Programs</a>
+      <a href="#faculty">Faculty Members</a>
+      <a href="#inquiry">Admission Inquiry</a>
+    </nav>
+  </header>
+
+  <!-- Section 1: Home -->
+  <section id="home">
+    <h1>Welcome to the Creative Technology Department</h1>
+    <p>The Creative Technology Department teaches students how to design, code and tell stories using technology. Our students learn game development, interactive media and animation through practical, project-based classes taught by experienced faculty.</p>
+    <p>Join us to turn your creative ideas into real digital products.</p>
+  </section>
+
+  <!-- Section 2: Academic Programs -->
+  <section id="programs">
+    <h2>Academic Programs</h2>
+    <div class="container">
+      <div class="box">
+        <img src="image/Game.png" alt="Game Design">
+        <h3>BS Game Design and Development</h3>
+        <p>Learn game mechanics, level design and 2D and 3D game development.</p>
+      </div>
+      <div class="box">
+        <img src="image/Media.png" alt="Interactive Media">
+        <h3>BS Interactive Media and UX Design</h3>
+        <p>Design and build websites and apps that are easy and enjoyable to use.</p>
+      </div>
+      <div class="box">
+        <img src="image/Animation.png" alt="Animation">
+        <h3>BS Animation and Immersive Media</h3>
+        <p>Create 3D animation, visual effects and virtual reality experiences.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Faculty Members -->
+  <section id="faculty">
+    <h2>Faculty Members</h2>
+    <div class="container">
+      <div class="box">
+        <img src="image/Dean.jpeg" alt="Dean" width="200px" height="200px">
+        <h3>Prof. Dr. Sharif Hussain</h3>
+        <p>Dean</p>
+      </div>
+      <div class="box">
+        <img src="image/HOD.jpeg" alt="Head of Department" width="200px" height="200px">
+        <h3>Prof. Ali Javaid Pirzada</h3>
+        <p>Head of Department (HoD)</p>
+      </div>
+      <div class="box">
+        <img src="image/Faculty.jpeg" alt="Favourite Faculty Member" width="200px" height="200px">
+        <h3>Prof. Wasim Wahid</h3>
+        <p>Favourite Faculty Member</p>
+      </div>
+      <div class="box">
+        <img src="image/Advisor.jpeg" alt="Class Advisor" width="200px" height="200px">
+        <h3>Prof. Shakeel Mehmood</h3>
+        <p>Class Advisor</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Admission Inquiry -->
+  <section id="inquiry">
+    <h2>Admission Inquiry</h2>
+    <form id="inquiryForm">
+
+      <label for="fullName">Full Name</label>
+      <input type="text" id="fullName" placeholder="Enter your full name">
+      <span class="error" id="nameError"></span>
+
+      <label for="email">Email Address</label>
+      <input type="text" id="email" placeholder="Enter your email">
+      <span class="error" id="emailError"></span>
+
+      <label for="mobile">Mobile Number</label>
+      <input type="text" id="mobile" placeholder="Enter your mobile number">
+      <span class="error" id="mobileError"></span>
+
+      <label for="program">Select Academic Program</label>
+      <select id="program">
+        <option value="">-- Select a program --</option>
+        <option value="Game Design">BS Game Design and Development</option>
+        <option value="Interactive Media">BS Interactive Media and UX Design</option>
+        <option value="Animation">BS Animation and Immersive Media</option>
+      </select>
+      <span class="error" id="programError"></span>
+
+      <label for="description">Inquiry Description</label>
+      <textarea id="description" rows="5" placeholder="Write your inquiry here"></textarea>
+      <span class="error" id="descError"></span>
+
+      <button type="submit">Submit Inquiry</button>
+      <p id="successMessage"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Creative Technology Department</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
